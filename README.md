@@ -1,3 +1,5 @@
+> **说明：本仓库为早期版本，正式版本见 [fanli-daoshi-local](https://github.com/ED-dddddi-li/fanli-daoshi-local)。**
+
 # 反例导师
 
 给 Python 初学者的反例驱动分层提示工具。学生提交一个函数后，工具先找出一个**真实跑出来的最小反例**，再据此给出三层递进提示，不直接给答案。
